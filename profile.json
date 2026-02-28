@@ -1,0 +1,58 @@
+{
+  "name": "Raj Sharma",
+  "age": 28,
+  "email": "raj.sharma@email.com",
+  "phone": "+91-9876543210",
+  "location": "Hyderabad, India",
+  "current_role": "Senior Software Engineer",
+  "current_company": "TechMinds Solutions",
+  "experience_years": 5,
+  "skills": {
+    "primary": ["Python", "Django", "FastAPI", "PostgreSQL"],
+    "secondary": ["Redis", "Docker", "AWS", "React"],
+    "tools": ["Git", "Jenkins", "Celery", "Elasticsearch", "Linux", "Nginx"],
+    "soft": ["Team Leadership", "Code Reviews", "Agile/Scrum", "Mentoring"]
+  },
+  "education": {
+    "degree": "B.Tech in Computer Science & Engineering",
+    "university": "JNTU Hyderabad",
+    "year": 2019,
+    "gpa": "8.2/10"
+  },
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "TechMinds Solutions",
+      "duration": "Jan 2022 - Present",
+      "years": 3,
+      "highlights": [
+        "Led backend team of 4 engineers building a SaaS platform serving 50K+ users",
+        "Architected microservices migration from monolith Django app, reducing latency by 40%",
+        "Built real-time notification system using Redis pub/sub and WebSockets",
+        "Implemented CI/CD pipelines with Jenkins and Docker, cutting deploy time by 60%",
+        "Mentored 3 junior developers through structured code review process"
+      ]
+    },
+    {
+      "role": "Software Engineer",
+      "company": "CodeCraft Technologies",
+      "duration": "Jul 2019 - Dec 2021",
+      "years": 2.5,
+      "highlights": [
+        "Developed RESTful APIs using Django REST Framework for fintech applications",
+        "Designed and optimized PostgreSQL schemas handling 10M+ transactions daily",
+        "Integrated AWS S3, SQS, and Lambda for async document processing pipeline",
+        "Built admin dashboards with React for internal operations team",
+        "Reduced API response times by 35% through query optimization and caching"
+      ]
+    }
+  ],
+  "target": {
+    "roles": ["Technical Lead", "Senior Software Engineer", "Lead Backend Engineer", "Engineering Manager"],
+    "salary_range": "18-25 LPA",
+    "locations": ["Hyderabad", "Remote", "Bangalore"],
+    "preferred_type": ["Full-time"],
+    "notice_period": "30 days"
+  },
+  "summary": "Results-driven Software Engineer with 5+ years of experience building scalable web applications with Python, Django, and FastAPI. Proven track record of leading teams, architecting microservices, and delivering high-performance backend systems. Seeking leadership roles to drive technical excellence and team growth."
+}
